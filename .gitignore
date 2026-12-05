@@ -1,0 +1,16 @@
+# Secrets and local files
+.env
+.env.*
+!.env.example
+.vercel/
+node_modules/
+dist/
+logs/
+*.log
+# Business documents are not part of the code
+*.docx
+.DS_Store
+Thumbs.db
+
+# originals saved before product photos were shrunk
+photo-backup/
